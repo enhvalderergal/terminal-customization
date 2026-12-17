@@ -29,12 +29,12 @@ BASHDATA="$HOME/.local/state/bash"
 # Only run the bashrc for interactive shells.
 [[ $- == *i* ]] || return
 
-source "$BASHCONFIG/aliases
-source "$BASHCONFIG/functions
-source "$BASHCONFIG/history
-source "$BASHCONFIG/customisation
-source "$BASHCONFIG/completion
-source "$BASHCONFIG/logo
+source "$BASHCONFIG/aliases"
+source "$BASHCONFIG/functions"
+source "$BASHCONFIG/history"
+source "$BASHCONFIG/customisation"
+source "$BASHCONFIG/completion"
+source "$BASHCONFIG/logo"
 
 EOF
 
